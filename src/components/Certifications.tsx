@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Award, Download, ExternalLink, FileText, FolderPlus, X, ZoomIn } from 'lucide-react';
+import { Award, Download, FileText, FolderPlus, X, ZoomIn } from 'lucide-react';
 import {
   RESUME_CERTIFICATIONS,
   UPLOADED_CERTIFICATES,
@@ -84,8 +84,8 @@ export const Certifications: React.FC = () => {
                         className="inline-flex items-center gap-1.5 text-[0.79rem] font-semibold px-3 py-1.5 rounded-lg text-white flex-1 justify-center transition-all hover:brightness-110"
                         style={{ background: 'linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%)' }}
                       >
-                        <ExternalLink size={13} aria-hidden="true" />
                         View Certificate
+                        <span aria-hidden="true">↗️</span>
                       </a>
                     ) : (
                       <button
@@ -136,40 +136,42 @@ export const Certifications: React.FC = () => {
           </div>
         )}
 
-        {/* Resume-Verified Certifications Record */}
-        <div className="glass-card p-6 sm:p-8 reveal">
-          <div className="flex items-center gap-3 mb-5">
-            <span className="w-9 h-9 rounded-xl bg-[var(--accent-soft)] border border-[var(--border-accent)] text-[var(--accent-electric)] inline-flex items-center justify-center shrink-0">
-              <Award size={18} aria-hidden="true" />
-            </span>
-            <h3 className="font-display text-[1.08rem] font-semibold text-[var(--heading)]">
-              Verified Certifications on Resume
-            </h3>
-          </div>
+        {/* Additional Certifications on Resume (no duplicate entries) */}
+        {RESUME_CERTIFICATIONS.length > 0 && (
+          <div className="glass-card p-6 sm:p-8 reveal">
+            <div className="flex items-center gap-3 mb-5">
+              <span className="w-9 h-9 rounded-xl bg-[var(--accent-soft)] border border-[var(--border-accent)] text-[var(--accent-electric)] inline-flex items-center justify-center shrink-0">
+                <Award size={18} aria-hidden="true" />
+              </span>
+              <h3 className="font-display text-[1.08rem] font-semibold text-[var(--heading)]">
+                Additional Certifications on Resume
+              </h3>
+            </div>
 
-          <ul className="flex flex-col">
-            {RESUME_CERTIFICATIONS.map((cert, idx) => (
-              <li
-                key={`${cert.name}-${cert.issuer}`}
-                className={`flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 py-3.5 ${
-                  idx !== RESUME_CERTIFICATIONS.length - 1
-                    ? 'border-b border-[var(--border)]'
-                    : ''
-                } ${idx === 0 ? 'pt-0' : ''} ${
-                  idx === RESUME_CERTIFICATIONS.length - 1 ? 'pb-0' : ''
-                }`}
-              >
-                <div className="text-[0.96rem]">
-                  <span className="font-medium text-[var(--heading)]">{cert.name}</span>
-                  <span className="text-[var(--muted)]"> — {cert.issuer}</span>
-                </div>
-                <span className="font-mono text-[0.78rem] text-[var(--subtle)] whitespace-nowrap">
-                  {cert.date}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </div>
+            <ul className="flex flex-col">
+              {RESUME_CERTIFICATIONS.map((cert, idx) => (
+                <li
+                  key={`${cert.name}-${cert.issuer}`}
+                  className={`flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1 py-3.5 ${
+                    idx !== RESUME_CERTIFICATIONS.length - 1
+                      ? 'border-b border-[var(--border)]'
+                      : ''
+                  } ${idx === 0 ? 'pt-0' : ''} ${
+                    idx === RESUME_CERTIFICATIONS.length - 1 ? 'pb-0' : ''
+                  }`}
+                >
+                  <div className="text-[0.96rem]">
+                    <span className="font-medium text-[var(--heading)]">{cert.name}</span>
+                    <span className="text-[var(--muted)]"> — {cert.issuer}</span>
+                  </div>
+                  <span className="font-mono text-[0.78rem] text-[var(--subtle)] whitespace-nowrap">
+                    {cert.date}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
 
       {/* Full-size Image Lightbox Modal */}

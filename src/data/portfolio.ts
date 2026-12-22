@@ -53,7 +53,7 @@ export interface StatItem {
 export const ABOUT_STATS: readonly StatItem[] = [
   { value: '9.23', countTarget: 9.23, decimals: 2, label: 'CGPA (4 Semesters)' },
   { value: '96.3%', countTarget: 96.3, decimals: 1, suffix: '%', label: 'Senior Secondary' },
-  { value: '6', countTarget: 6, decimals: 0, label: 'Certifications' },
+  { value: '7', countTarget: 7, decimals: 0, label: 'Certifications' },
 ];
 
 export interface SkillCategory {
