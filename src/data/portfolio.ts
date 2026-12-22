@@ -6,7 +6,7 @@ export const PROFILE = {
   eyebrow: 'B.Tech CSE (AI & ML) · Third-Year Student',
   roleLine: 'Computer Science and Engineering (AI & ML) · Sandip University',
   heroIntro:
-    'Third-year B.Tech Computer Science and Engineering (AI & ML) student at Sandip University, Nashik, with research internship experience at IIT Tirupati on Machine Learning-based crack detection. Focused on Computer Vision, Deep Learning, Natural Language Processing (NLP), and full-stack AI engineering.',
+    'B.Tech CSE (AI & ML) student at Sandip University with 9.23 CGPA and research internship experience at IIT Tirupati. Built full-stack and RAG-based AI applications using Python, FastAPI, React, TypeScript, Node.js, and PostgreSQL.',
   email: 'renuyadavsalla7@gmail.com',
   linkedin: 'https://www.linkedin.com/in/salla-renuka-803053331/',
   github: 'https://github.com/SallaRenuka',
@@ -18,16 +18,16 @@ export const PROFILE = {
 export const MARQUEE_SKILLS: readonly string[] = [
   'Python',
   'C++',
-  'Machine Learning',
-  'Computer Vision',
-  'NLP',
+  'RAG',
+  'LLMs',
+  'Llama 3.2',
+  'Ollama',
   'FAISS',
   'BM25',
   'Cross-Encoder',
-  'Llama 3.2',
-  'Ollama',
+  'Computer Vision',
   'FastAPI',
-  'React',
+  'React.js',
   'TypeScript',
   'Node.js',
   'PostgreSQL',
@@ -37,9 +37,9 @@ export const MARQUEE_SKILLS: readonly string[] = [
 ];
 
 export const ABOUT_PARAGRAPHS: readonly string[] = [
-  "Hello! I'm Salla Renuka, a third-year B.Tech Computer Science and Engineering (AI & ML) student at Sandip University, Nashik (2024–2028).",
-  'My technical interests center on Computer Vision, Deep Learning, and Natural Language Processing (NLP) research. During my three-month research internship in the Mechanical Engineering Department at IIT Tirupati (January – March 2026), I studied Machine Learning, Deep Learning, and image processing techniques for real-time crack and defect detection in metal-based additive manufactured surfaces, documenting an AI-based framework in a research paper.',
-  'Beyond research, I enjoy building end-to-end software systems — including HybridRAG, an NLP document question answering system using hybrid retrieval and local LLM generation, and BloodMitra, a deployed full-stack blood donation platform. As a Top 5 student in my branch and a Google Student Ambassador (2026), I aim to contribute to impactful AI/ML research and software engineering teams.',
+  "Hello! I'm Salla Renuka, a third-year B.Tech Computer Science and Engineering (AI & ML) student at Sandip University, Nashik (2024–2028) with a 9.23 CGPA.",
+  'During my three-month research internship in the Mechanical Engineering Department at IIT Tirupati (January – March 2026), I studied Machine Learning, Deep Learning, and image processing techniques across CNN, YOLO, Faster R-CNN, and Transformer-based approaches for real-time crack and defect detection in metal additive manufactured surfaces, authoring a research paper proposing an AI-based framework.',
+  'I build full-stack and RAG-based AI applications using Python, FastAPI, React, TypeScript, Node.js, and PostgreSQL — including BloodMitra, a deployed blood donation platform, and HybridRAG, a local LLM document question-answering system. As the highest CGPA holder in my branch and a Google Student Ambassador (2026), I aim to contribute to impactful AI/ML research and software engineering teams.',
 ];
 
 export interface StatItem {
@@ -53,7 +53,7 @@ export interface StatItem {
 export const ABOUT_STATS: readonly StatItem[] = [
   { value: '9.23', countTarget: 9.23, decimals: 2, label: 'CGPA (4 Semesters)' },
   { value: '96.3%', countTarget: 96.3, decimals: 1, suffix: '%', label: 'Senior Secondary' },
-  { value: 'Top 5', label: 'CSE (AI & ML) Branch' },
+  { value: '6', countTarget: 6, decimals: 0, label: 'Certifications' },
 ];
 
 export interface SkillCategory {
@@ -70,14 +70,12 @@ export const SKILL_CATEGORIES: readonly SkillCategory[] = [
   {
     title: 'AI & Machine Learning',
     items: [
-      'Machine Learning',
-      'NLP',
+      'RAG',
+      'LLMs (Llama 3.2, Ollama)',
       'FAISS',
       'BM25',
       'RRF',
       'Cross-Encoder Reranking',
-      'Llama 3.2',
-      'Ollama',
     ],
   },
   {
@@ -92,7 +90,7 @@ export const SKILL_CATEGORIES: readonly SkillCategory[] = [
   },
   {
     title: 'Web Development',
-    items: ['FastAPI', 'React', 'TypeScript', 'Node.js', 'HTML', 'CSS', 'Tailwind CSS'],
+    items: ['HTML', 'CSS', 'Tailwind CSS', 'React.js', 'TypeScript', 'Node.js', 'FastAPI'],
   },
   {
     title: 'Databases',
@@ -113,7 +111,7 @@ export const SKILL_CATEGORIES: readonly SkillCategory[] = [
   },
   {
     title: 'Currently Learning',
-    items: ['PyTorch', 'OpenCV', 'Express.js', 'Docker (Basics)'],
+    items: ['Express.js', 'OpenCV', 'PyTorch', 'Docker (Basics)'],
     variant: 'accent',
   },
 ];
@@ -127,10 +125,11 @@ export const INTERNSHIP = {
   researchTopic:
     'Machine Learning-Based Framework for Real-Time Crack Detection and Quality Assessment in Additive Manufacturing.',
   responsibilities: [
-    'Researched Machine Learning and Deep Learning techniques for crack and defect detection in 3D-printed metal components.',
-    'Explored CNN, YOLO, Faster R-CNN and Transformer-based approaches for surface cracks, micro-cracks and porosity.',
-    'Reviewed Computer Vision image processing techniques, including noise removal, image enhancement and edge detection, for improving defect identification.',
-    'Documented research in a paper proposing an AI-based framework that combines Computer Vision and Machine Learning for real-time defect detection and quality assessment.',
+    'Researched a framework for real-time crack detection and quality assessment of metal additive manufactured surfaces.',
+    'Studied machine learning and deep learning techniques for detecting cracks and defects in 3D-printed metal components.',
+    'Explored 4 model approaches: CNN, YOLO, Faster R-CNN and Transformer-based, for detecting surface cracks, micro-cracks and porosity.',
+    'Reviewed image processing techniques (noise removal, image enhancement, edge detection) to improve defect identification.',
+    'Authored a research paper proposing an AI framework combining computer vision and machine learning for real-time defect detection.',
   ],
   focusTags: ['Computer Vision', 'CNN', 'YOLO', 'Faster R-CNN', 'Transformers', 'Image Processing'],
 } as const;
@@ -180,18 +179,37 @@ export interface ProjectItem {
 
 export const PROJECTS: readonly ProjectItem[] = [
   {
+    title: 'BloodMitra: Blood Donation Platform',
+    shortTitle: 'BloodMitra',
+    date: '2026',
+    category: 'Full-Stack Web Platform',
+    description:
+      'A deployed full-stack platform connecting blood donors, recipients, and hospitals for emergency blood requests.',
+    problem:
+      'Connects blood donors, recipients, and hospitals with ABO-compatible matching, real-time inventory visibility across 8 blood groups, and verified access workflows.',
+    features: [
+      'Built and deployed a full-stack platform connecting blood donors, recipients and hospitals for emergency blood requests.',
+      'Implemented ABO blood group-based donor matching with in-app notifications and a hospital portal with real-time inventory across 8 blood groups.',
+      'Developed donor ID verification and rejection workflows, with authentication and role-based access control (RBAC).',
+      'Secured donor documents by adding data protection measures and user access validation.',
+    ],
+    technologies: ['React', 'TypeScript', 'Node.js', 'PostgreSQL'],
+    githubUrl: 'https://github.com/SallaRenuka',
+    liveUrl: 'https://blood-mitra.vercel.app/',
+  },
+  {
     title: 'HybridRAG – AI-Powered Document Question Answering System',
     shortTitle: 'HybridRAG',
     date: 'August 2026 – Present',
-    category: 'AI / NLP & Full-Stack',
+    category: 'AI / RAG & Full-Stack',
     description:
-      'An AI-powered NLP system for document question answering combining hybrid information retrieval with local LLM-based answer generation.',
+      'A document question-answering system combining hybrid retrieval with local LLM-based answer generation.',
     problem:
-      'Combines dense semantic retrieval and sparse keyword matching with reranking to surface more relevant document context before generating grounded answers locally.',
+      'Combines dense semantic retrieval (FAISS) and sparse keyword retrieval (BM25) with reranking to retrieve relevant context and improve answer relevance.',
     features: [
-      'Developed an AI-powered NLP system for document question answering using FAISS and BM25 hybrid information retrieval.',
-      'Integrated Reciprocal Rank Fusion (RRF) and Cross-Encoder reranking to combine and refine retrieval results.',
-      'Integrated Llama 3.2 through Ollama for local LLM-based answer generation, with a Python (FastAPI) backend and React/TypeScript frontend.',
+      'Developed a document question-answering system using FAISS and BM25 hybrid retrieval to find relevant information.',
+      'Integrated Reciprocal Rank Fusion (RRF) and Cross-Encoder reranking to combine retrieval results and improve document relevance.',
+      'Integrated Ollama with Llama 3.2 for local LLM answer generation, with a FastAPI backend and React/TypeScript frontend.',
     ],
     technologies: [
       'Python',
@@ -207,23 +225,6 @@ export const PROJECTS: readonly ProjectItem[] = [
     ],
     githubUrl: 'https://github.com/SallaRenuka/HybridRAG',
   },
-  {
-    title: 'BloodMitra: Blood Donation Platform',
-    shortTitle: 'BloodMitra',
-    date: '2026',
-    category: 'Full-Stack Web Platform',
-    description:
-      'A deployed full-stack blood donation platform enabling ABO blood group donor matching, notifications, and real-time hospital inventory management.',
-    problem:
-      'Connects blood donors and hospitals through structured donor matching, real-time inventory visibility, and secure verification and access controls.',
-    features: [
-      'Built and deployed a full-stack platform with ABO blood group donor matching, notifications and real-time hospital inventory.',
-      'Developed donor ID verification, authentication, role-based access control and document security.',
-    ],
-    technologies: ['React', 'TypeScript', 'Node.js', 'PostgreSQL'],
-    githubUrl: 'https://github.com/SallaRenuka',
-    liveUrl: 'https://blood-mitra.vercel.app/',
-  },
 ];
 
 export interface AchievementItem {
@@ -238,28 +239,28 @@ export const ACHIEVEMENTS: readonly AchievementItem[] = [
     title: 'Academic Excellence',
     tag: 'Sandip University · 9.23 CGPA',
     description:
-      'Scored among the Top 5 students in the CSE (AI & ML) branch at Sandip University, with 96.3% in Senior Secondary and 88.8% in SSC.',
+      'Achieved the highest CGPA in the CSE (AI & ML) branch at Sandip University (9.23 CGPA), with 96.3% in Senior Secondary and 88.8% in SSC.',
     icon: 'trophy',
   },
   {
     title: 'IIT Tirupati Research Internship',
     tag: 'January – March 2026',
     description:
-      'Selected as a Research Intern in the Mechanical Engineering Department at IIT Tirupati, documenting an AI-based crack detection framework in a research paper.',
+      'Selected as a Research Intern in the Mechanical Engineering Department at IIT Tirupati and authored a research paper proposing an AI framework for real-time defect detection.',
     icon: 'microscope',
   },
   {
     title: 'Google Student Ambassador – 2026',
     tag: 'Selected · 2026',
     description:
-      "Selected to represent Google's student learning initiatives and encourage peer learning on campus.",
+      "Selected to represent Google's student learning initiatives, promoting technology awareness and peer learning on campus.",
     icon: 'sparkles',
   },
   {
     title: 'University Club Participation',
     tag: 'Campus Community',
     description:
-      'Participated in university clubs, supporting collaborative teamwork and peer knowledge-sharing.',
+      'Participated in university clubs and student activities, supporting teamwork and knowledge-sharing.',
     icon: 'users',
   },
 ];

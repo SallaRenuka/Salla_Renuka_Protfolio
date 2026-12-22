@@ -66,6 +66,11 @@ export const RESUME_CERTIFICATIONS: readonly ResumeCertification[] = [
     date: '2026',
   },
   {
+    name: 'Business and Sustainable Development',
+    issuer: 'NPTEL, IIT Bombay via SWAYAM',
+    date: 'August–September 2026',
+  },
+  {
     name: 'C Programming',
     issuer: 'Udemy',
     date: '2026',
